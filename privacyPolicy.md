@@ -1,6 +1,6 @@
 # Politique de Confidentialité de TISHOP
 
-**Dernière mise à jour : 21 février 2026**
+**Dernière mise à jour : 3 juin 2026**
 ## Introduction
 
 TISHOP (ci-après « la Plateforme » ou « nous ») prend très au sérieux la protection des données personnelles de ses utilisateurs. La présente Politique de Confidentialité explique comment nous collectons, utilisons, stockons et protégeons vos informations personnelles lorsque vous utilisez TISHOP. 
@@ -28,9 +28,18 @@ TiShop collecte des données personnelles et techniques pour fournir ses service
 ### 2.4 Données techniques et analytiques
 - **Données collectées** :  
   - Cookies strictement nécessaires à l’authentification  
-  - Vercel Analytics (analyse de performance de la plateforme)  
-  - Google Analytics pour les connexions futures via Google Auth (optionnelle)  
+  - Données analytiques internes (ex. pages vues, clics de navigation, démarrage/validation d’inscription, étapes de parcours d’achat)  
+  - Données techniques minimales liées au suivi analytique (session technique, chemin de page, source de trafic, référent, métadonnées d’événement)  
+  - Préférences stockées localement sur votre appareil via `localStorage` :
+    - `TiShop:analytics:consent` (votre choix accepter/refuser)
+    - `TiShop:analytics:session` (identifiant de session analytique)
 - **Finalité** : Assurer le bon fonctionnement de la plateforme, sécuriser les sessions utilisateur, analyser l’usage de la plateforme pour améliorer l’expérience utilisateur et planifier les développements futurs.
+
+### 2.5 Consentement analytique (opt-in)
+- Le suivi analytique non essentiel est **désactivé par défaut**.
+- TiShop n’active ce suivi qu’après votre action explicite sur la bannière de consentement (bouton **Accepter**).
+- Si vous choisissez **Refuser**, aucun événement analytique non essentiel n’est envoyé.
+- Vous pouvez modifier votre choix à tout moment depuis **Paramètres de confidentialité**.
 
 Toutes les données collectées sont traitées légalement, de manière transparente, et uniquement dans le but de fournir le service TiShop et de se conformer aux obligations légales.
 
@@ -49,7 +58,7 @@ TiShop collecte vos données dans un but précis et ne les conserve que pour la 
 - **Informations de compte** : Conservées tant que le compte existe. À la suppression du compte, les données générales sont conservées 30 jours avant effacement complet.  
 - **Données KYC** : Stockées de façon sécurisée et chiffrée pour se conformer aux obligations légales applicables. La durée exacte de conservation dépend de la réglementation en vigueur et des exigences légales locales.  
 - **Données transactionnelles** : Conservées jusqu’à 5 ans pour se conformer aux obligations comptables et fiscales.  
-- **Données techniques et analytiques** : Conservées de manière agrégée et anonymisée pour analyses internes. Les cookies strictement nécessaires à l’authentification sont conservés uniquement pendant la durée de session active.
+- **Données techniques et analytiques** : Les événements analytiques sont conservés pour une durée maximale de **12 mois**, puis supprimés ou anonymisés. Les cookies strictement nécessaires à l’authentification sont conservés uniquement pendant la durée de session active.
 
 Toutes les données sont chiffrées et protégées contre tout accès non autorisé ou divulgation accidentelle.
 
@@ -74,6 +83,11 @@ Vous pouvez vous opposer à certains traitements ou demander leur limitation si 
 
 ### 4.6 Exercice de vos droits
 Pour exercer vos droits, vous pouvez contacter TiShop à l’adresse : **support@tishop.co**. Toutes les demandes seront traitées dans un délai raisonnable conformément à la loi applicable.
+
+### 4.7 Gestion de votre consentement analytique
+- Vous pouvez accepter ou refuser le suivi analytique non essentiel.
+- Vous pouvez retirer votre consentement à tout moment via **Paramètres de confidentialité**.
+- Le retrait du consentement n’affecte pas la légalité des traitements effectués avant ce retrait.
 
 ## 5. Sécurité des données
 
@@ -161,7 +175,7 @@ TiShop prend très au sérieux la confidentialité de vos informations. Nous ne 
 ### 1. Fournisseurs et partenaires tiers
 Pour le fonctionnement de la plateforme, certaines données peuvent être transmises à des prestataires tiers, tels que :  
 - Services de paiement (ex. MonCash pour les paiements des vendeurs)  
-- Hébergement et services cloud (ex. Vercel pour l’infrastructure et l’analytique)  
+- Hébergement et services cloud (ex. Vercel pour l’infrastructure, Supabase pour le stockage de données applicatives et analytiques)  
 - Services d’authentification (ex. Google Auth dans le futur)  
 
 Tous ces prestataires sont contractuellement tenus de protéger vos données et de les utiliser uniquement pour la finalité spécifiée.
